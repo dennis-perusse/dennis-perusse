@@ -1,16 +1,14 @@
-## Hi there 👋
+# Dennis Perusse — Made With Math
 
-<!--
-**dennis-perusse/dennis-perusse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Support My Work
 
-Here are some ideas to get you started:
+### **Made With Math**
+https://www.patreon.com/c/madewithmath/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you’d like to support my work or obtain licensing options for some of my 3D designs, you can visit my Patreon above.  
+Support helps me continue building accessible math tools, LaTeX workflows, and experimental projects focused on education, accessibility, and making.
+
+---
+
+Welcome to my GitHub profile.  
+This space is where I explore mathematical tools, accessibility experiments, and technical builds that connect math, engineering, and creative design.
